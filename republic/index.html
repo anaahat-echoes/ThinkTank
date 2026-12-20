@@ -11,7 +11,8 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:ui-rounded,"Avenir Next",Avenir,"Segoe UI",sans-serif;line-height:1.55}a{color:inherit}.wrap{width:min(1080px,calc(100% - 38px));margin:auto}
 header{padding:21px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{font-size:1.18rem;font-weight:850;letter-spacing:-.04em;text-decoration:none}.back{font-size:.9rem;color:var(--muted);text-decoration:none}
 .hero{padding:52px 0 34px;max-width:790px}.eyebrow{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;font-weight:850;color:var(--muted)}h1{font-size:clamp(2.8rem,7vw,5.2rem);line-height:.98;letter-spacing:-.075em;margin:13px 0 17px}h1 span{color:var(--coral)}.lead{font-size:1.15rem;color:var(--muted);max-width:690px}.note{margin:24px 0 0;padding:15px 19px;border-left:4px solid var(--gold);background:rgba(255,253,248,.75);border-radius:0 13px 13px 0;color:#46525a}
-.section{padding:32px 0;border-top:1px solid var(--line)}h2{font-size:1.8rem;letter-spacing:-.05em;margin:5px 0 8px}.sub{color:var(--muted);max-width:700px;margin:0 0 19px}
+.section{padding:32px 0;border-top:1px solid var(--line)}
+.expedition-nav{position:sticky;top:0;z-index:20;display:flex;justify-content:center;gap:10px;padding:9px 12px;margin:0 -1px 10px;background:rgba(245,241,232,.94);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:0 0 14px 14px}.expedition-nav a{font-size:.82rem;font-weight:800;text-decoration:none;padding:7px 13px;border-radius:999px;background:#fffdf8;border:1px solid var(--line)}.expedition-nav a:hover{border-color:var(--coral);color:#a44e3d}.territory-section{position:relative}.return-links{display:flex;flex-wrap:wrap;gap:9px;margin-top:17px}.return-links a{font-size:.82rem;font-weight:800;text-decoration:none;color:#52615a;background:#f0eee5;border:1px solid var(--line);padding:8px 12px;border-radius:999px}.return-links a:hover{color:#a44e3d;border-color:var(--coral)}h2{font-size:1.8rem;letter-spacing:-.05em;margin:5px 0 8px}.sub{color:var(--muted);max-width:700px;margin:0 0 19px}
 .map-shell{background:#e8eee7;border:1px solid rgba(32,43,53,.1);border-radius:24px;overflow:hidden;padding:12px}.map-shell svg{display:block;width:100%;height:auto}.map-caption{display:flex;justify-content:space-between;gap:12px;padding:10px 8px 3px;color:#52615a;font-size:.82rem}.map-caption strong{color:var(--ink)}
 .territories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-top:17px}.territory{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:17px;padding:17px;transition:transform .15s,border-color .15s}.territory:hover{transform:translateY(-2px);border-color:var(--coral)}.territory .num{font-size:.68rem;letter-spacing:.13em;font-weight:850;color:var(--muted)}.territory .emoji{font-size:1.45rem;margin:7px 0 3px}.territory h3{font-size:1.08rem;margin:0 0 4px}.territory p{font-size:.86rem;color:var(--muted);margin:0}.territory .ref{display:block;margin-top:9px;font-size:.73rem;font-weight:800;color:#6c777c}
 .quest-intro{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}.quest-key{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:16px}.quest-key b{display:block;margin:5px 0}.quest-key p{font-size:.88rem;color:var(--muted);margin:0}.step{font-size:.67rem;letter-spacing:.13em;text-transform:uppercase;font-weight:850;color:var(--coral)}
@@ -27,6 +28,7 @@ footer{padding:23px 0 35px;border-top:1px solid var(--line);color:var(--muted);f
 <body>
 <div class="wrap">
 <header><a class="brand" href="../">← ThinkTank</a><a class="back" href="../">All expeditions</a></header>
+<nav class="expedition-nav" aria-label="Expedition navigation"><a href="#map">↑ Map</a><a href="#territories">Six territories</a></nav>
 <main>
 <section class="hero">
 <div class="eyebrow">ThinkTank · Philosophy / Politics / Justice</div>
@@ -73,7 +75,7 @@ footer{padding:23px 0 35px;border-top:1px solid var(--line);color:var(--muted);f
 </svg>
 <div class="map-caption"><strong>Six stops, one connected argument.</strong><span>Tap a numbered marker to jump to its territory.</span></div>
 </div>
-<div class="territories">
+<div class="territories" id="territories">
 <a class="territory" href="#territory-1"><span class="num">01 · BOOK I</span><div class="emoji">⚖️</div><h3>Justice District</h3><p>What is justice, anyway?</p><span class="ref">327a–354c ↗</span></a>
 <a class="territory" href="#territory-2"><span class="num">02 · BOOK II</span><div class="emoji">💍</div><h3>The Invisible World</h3><p>Would you still be just if nobody knew?</p><span class="ref">357a–367e ↗</span></a>
 <a class="territory" href="#territory-3"><span class="num">03 · BOOK IV</span><div class="emoji">🏙️</div><h3>City of Ideas</h3><p>Can a city be just like a person?</p><span class="ref">427c–445e ↗</span></a>
@@ -90,6 +92,7 @@ footer{padding:23px 0 35px;border-top:1px solid var(--line);color:var(--muted);f
 <div class="quest-key"><span class="step">Quest 2</span><b>Reading · Follow the argument</b><p>Read a focused passage. Notice who is speaking, what they claim, and how Socrates tests the claim.</p></div>
 <div class="quest-key"><span class="step">Quest 3</span><b>After reading · Test the thinking</b><p>Return to the first question. Try a counterexample, consider an opposing view and decide what — if anything — changed.</p></div>
 </div>
+<div class="return-links"><a href="#map">↑ Back to expedition map</a><a href="#territories">Browse all six territories</a></div>
 </section>
 
 <section class="territory-section" id="territory-1">
@@ -156,6 +159,7 @@ footer{padding:23px 0 35px;border-top:1px solid var(--line);color:var(--muted);f
 <article class="quest"><span class="step">Quest 3 · After</span><h3>Does the diagnosis hold up?</h3><p>What does Plato understand about the dangers of political power? Where does he misunderstand democracy or underestimate its strengths?</p><p>Compare his claims with a real democracy, but be precise: ancient Athens and modern representative democracies are not the same system.</p></article>
 </div>
 <details><summary>Conversation companion: read critically, not dismissively</summary><p>Plato wrote in the aftermath of conflict and political upheaval in Athens, and Socrates was executed by the restored democracy in 399 BCE. That context matters, but it does not by itself prove that Plato's argument is either correct or merely personal bitterness. Separate the historical context, the argument he gives, and our evaluation of it.</p></details>
+<div class="return-links"><a href="#map">↑ Back to expedition map</a><a href="#territories">Browse all six territories</a></div>
 </section>
 
 <section class="section">
