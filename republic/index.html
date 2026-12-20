@@ -1,112 +1,170 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f1e8">
-  <meta name="description" content="The Republic Expedition: six territories, big questions, and a journey through Plato's Republic.">
-  <title>The Republic Expedition | ThinkTank</title>
-  <style>
-    :root{--paper:#f5f1e8;--ink:#202b35;--muted:#657078;--coral:#e87961;--gold:#e8bd59;--blue:#6e9eae;--green:#829b78;--card:#fffdf8;--line:rgba(32,43,53,.13)}
-    *{box-sizing:border-box}
-    body{margin:0;background:var(--paper);color:var(--ink);font-family:ui-rounded,"Avenir Next",Avenir,"Segoe UI",sans-serif;line-height:1.5}
-    a{color:inherit}
-    .wrap{width:min(1080px,calc(100% - 40px));margin:auto}
-    header{padding:22px 0;display:flex;justify-content:space-between;align-items:center;gap:18px}
-    .brand{font-weight:850;letter-spacing:-.04em;font-size:1.2rem;text-decoration:none}
-    .back{font-size:.9rem;color:var(--muted);text-decoration:none}
-    .back:hover{color:var(--coral)}
-    .hero{padding:54px 0 42px;max-width:790px}
-    .eyebrow{font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;font-weight:850;color:var(--muted)}
-    h1{font-size:clamp(2.8rem,7vw,5.3rem);line-height:.98;letter-spacing:-.075em;margin:13px 0 18px}
-    h1 span{color:var(--coral)}
-    .lead{font-size:1.16rem;color:var(--muted);max-width:680px}
-    .note{margin:28px 0 0;padding:17px 20px;border-left:4px solid var(--gold);background:rgba(255,253,248,.7);border-radius:0 13px 13px 0;color:#47535a}
-    .section{padding:35px 0;border-top:1px solid var(--line)}
-    h2{font-size:1.8rem;letter-spacing:-.05em;margin:5px 0 8px}
-    .sub{color:var(--muted);max-width:650px;margin:0 0 22px}
-    .map{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-    .territory{background:var(--card);border:1px solid var(--line);border-radius:19px;padding:19px;min-height:190px;position:relative;overflow:hidden}
-    .territory.current{border:2px solid var(--coral);padding:18px;background:#fffaf5}
-    .territory .number{font-size:.72rem;letter-spacing:.13em;font-weight:850;color:var(--muted)}
-    .territory .emoji{font-size:1.7rem;margin:12px 0 5px}
-    .territory h3{font-size:1.18rem;letter-spacing:-.03em;margin:0 0 5px}
-    .territory p{font-size:.9rem;color:var(--muted);margin:0}
-    .territory .book{display:inline-block;margin-top:12px;font-size:.75rem;font-weight:800;color:#68747a}
-    .current-label{display:inline-block;margin-top:10px;color:#a44e3d;font-size:.7rem;font-weight:850;letter-spacing:.1em;text-transform:uppercase}
-    .quest-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
-    .quest{padding:19px;border-radius:17px;background:var(--card);border:1px solid var(--line)}
-    .quest .step{font-size:.7rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase;color:var(--coral)}
-    .quest h3{margin:8px 0 6px;font-size:1.12rem}
-    .quest p{margin:0;color:var(--muted);font-size:.91rem}
-    .first{background:#fffaf5;border:1px solid rgba(232,121,97,.28);border-radius:22px;padding:25px;margin-top:22px}
-    .first h3{font-size:1.45rem;letter-spacing:-.04em;margin:5px 0 8px}
-    .first p{color:var(--muted)}
-    .prompt{font-size:1.15rem!important;color:var(--ink)!important;font-weight:750;line-height:1.45;padding:15px 17px;background:#fffdf8;border-radius:13px;margin:18px 0!important}
-    .columns{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:16px}
-    .mini{padding:17px;background:rgba(255,255,255,.65);border-radius:14px}
-    .mini h4{margin:0 0 7px;font-size:.95rem}
-    .mini p{margin:0;font-size:.9rem}
-    .refs{font-size:.85rem;color:var(--muted)}
-    footer{padding:22px 0 35px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
-    @media(max-width:720px){.map{grid-template-columns:repeat(2,minmax(0,1fr))}.quest-grid{grid-template-columns:1fr}.columns{grid-template-columns:1fr}}
-    @media(max-width:470px){.map{grid-template-columns:1fr 1fr}.territory{padding:14px;min-height:180px}.territory.current{padding:13px}.hero{padding-top:38px}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f1e8">
+<meta name="description" content="Explore Plato's Republic through six territories, thought experiments and carefully chosen reading.">
+<title>The Republic Expedition | ThinkTank</title>
+<style>
+:root{--paper:#f5f1e8;--ink:#202b35;--muted:#657078;--coral:#e87961;--gold:#e8bd59;--blue:#6e9eae;--green:#829b78;--card:#fffdf8;--line:rgba(32,43,53,.14)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:ui-rounded,"Avenir Next",Avenir,"Segoe UI",sans-serif;line-height:1.55}a{color:inherit}.wrap{width:min(1080px,calc(100% - 38px));margin:auto}
+header{padding:21px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{font-size:1.18rem;font-weight:850;letter-spacing:-.04em;text-decoration:none}.back{font-size:.9rem;color:var(--muted);text-decoration:none}
+.hero{padding:52px 0 34px;max-width:790px}.eyebrow{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;font-weight:850;color:var(--muted)}h1{font-size:clamp(2.8rem,7vw,5.2rem);line-height:.98;letter-spacing:-.075em;margin:13px 0 17px}h1 span{color:var(--coral)}.lead{font-size:1.15rem;color:var(--muted);max-width:690px}.note{margin:24px 0 0;padding:15px 19px;border-left:4px solid var(--gold);background:rgba(255,253,248,.75);border-radius:0 13px 13px 0;color:#46525a}
+.section{padding:32px 0;border-top:1px solid var(--line)}h2{font-size:1.8rem;letter-spacing:-.05em;margin:5px 0 8px}.sub{color:var(--muted);max-width:700px;margin:0 0 19px}
+.map-shell{background:#e8eee7;border:1px solid rgba(32,43,53,.1);border-radius:24px;overflow:hidden;padding:12px}.map-shell svg{display:block;width:100%;height:auto}.map-caption{display:flex;justify-content:space-between;gap:12px;padding:10px 8px 3px;color:#52615a;font-size:.82rem}.map-caption strong{color:var(--ink)}
+.territories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-top:17px}.territory{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:17px;padding:17px;transition:transform .15s,border-color .15s}.territory:hover{transform:translateY(-2px);border-color:var(--coral)}.territory .num{font-size:.68rem;letter-spacing:.13em;font-weight:850;color:var(--muted)}.territory .emoji{font-size:1.45rem;margin:7px 0 3px}.territory h3{font-size:1.08rem;margin:0 0 4px}.territory p{font-size:.86rem;color:var(--muted);margin:0}.territory .ref{display:block;margin-top:9px;font-size:.73rem;font-weight:800;color:#6c777c}
+.quest-intro{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}.quest-key{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:16px}.quest-key b{display:block;margin:5px 0}.quest-key p{font-size:.88rem;color:var(--muted);margin:0}.step{font-size:.67rem;letter-spacing:.13em;text-transform:uppercase;font-weight:850;color:var(--coral)}
+.territory-section{padding:29px 0;border-top:1px solid var(--line);scroll-margin-top:15px}.territory-head{display:flex;align-items:flex-start;gap:14px}.territory-head .big{font-size:2rem;background:#fffdf8;border:1px solid var(--line);border-radius:15px;width:55px;height:55px;display:grid;place-items:center;flex:none}.territory-head h2{margin:0}.territory-head .meta{color:var(--muted);font-size:.83rem;margin-top:3px}.territory-section .intro{max-width:760px;color:#4d5960;margin:15px 0}
+.quest-box{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:15px}.quest{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:17px}.quest h3{font-size:1.04rem;margin:7px 0}.quest p{font-size:.9rem;color:#59646a;margin:0 0 9px}.quest ul{padding-left:18px;margin:8px 0 0;color:#59646a;font-size:.88rem}.quest li+li{margin-top:5px}.prompt{font-weight:750;color:var(--ink)!important;font-size:1rem!important;background:#f7f2e9;border-radius:11px;padding:12px}
+details{margin-top:13px;background:rgba(255,253,248,.72);border:1px solid var(--line);border-radius:13px;padding:12px 15px}summary{font-weight:750;cursor:pointer;font-size:.9rem}details p,details ul{color:#59646a;font-size:.88rem;margin:9px 0 2px}
+.reading-note{margin-top:20px;padding:17px 19px;border-radius:15px;background:#e8eee7;color:#45544b;font-size:.9rem}.reading-note strong{color:var(--ink)}
+footer{padding:23px 0 35px;border-top:1px solid var(--line);color:var(--muted);font-size:.84rem}
+@media(max-width:720px){.territories{grid-template-columns:repeat(2,minmax(0,1fr))}.quest-intro,.quest-box{grid-template-columns:1fr}.map-caption{display:block}.map-caption span{display:block;margin-top:4px}}
+@media(max-width:430px){.territories{gap:9px}.territory{padding:13px}.territory h3{font-size:1rem}.hero{padding-top:37px}}
+</style>
 </head>
 <body>
-  <div class="wrap">
-    <header><a class="brand" href="../">← ThinkTank</a><a class="back" href="../">All expeditions</a></header>
-    <main>
-      <section class="hero">
-        <div class="eyebrow">ThinkTank · Philosophy / Politics / Justice</div>
-        <h1>The Republic<br><span>Expedition</span></h1>
-        <p class="lead">A journey into one of the biggest questions people have ever argued about: what would it take to build a just society — and who should be trusted to lead it?</p>
-        <div class="note">You don't need to agree with Plato. Your job is to understand the argument, test it, look for its weak spots, and decide what you think.</div>
-      </section>
+<div class="wrap">
+<header><a class="brand" href="../">← ThinkTank</a><a class="back" href="../">All expeditions</a></header>
+<main>
+<section class="hero">
+<div class="eyebrow">ThinkTank · Philosophy / Politics / Justice</div>
+<h1>The Republic<br><span>Expedition</span></h1>
+<p class="lead">What makes a society just? Who should lead it? And how can we tell whether a person — or a whole city — is living well? Plato's <em>Republic</em> takes us on a long argument about questions that are still alive today.</p>
+<div class="note"><strong>Your mission:</strong> understand Plato's argument well enough to challenge it. You do not have to agree with him. A good question, a fair objection or a changed mind can be as valuable as an answer.</div>
+</section>
+<section class="section" id="map">
+<div class="eyebrow">The expedition map</div><h2>Six territories to explore</h2>
+<p class="sub">Follow the route in order, or revisit a territory when a later idea sends you back to an earlier question. Select a place on the map or use the cards below it.</p>
+<div class="map-shell">
+<svg viewBox="0 0 900 470" role="img" aria-labelledby="maptitle mapdesc" xmlns="http://www.w3.org/2000/svg">
+<title id="maptitle">Illustrated map of the six Republic Expedition territories</title><desc id="mapdesc">A winding path crosses a landscape of hills, a city, a school, a cave and a palace, linking six numbered destinations.</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#dce9e5"/><stop offset="1" stop-color="#f1e8d4"/></linearGradient><linearGradient id="hill" x2="0" y2="1"><stop stop-color="#a9bd9c"/><stop offset="1" stop-color="#7f9c7c"/></linearGradient></defs>
+<rect width="900" height="470" rx="18" fill="url(#sky)"/>
+<circle cx="765" cy="78" r="34" fill="#e9c66e"/>
+<path d="M0 245 Q130 120 270 225 T550 210 T900 190 V470 H0Z" fill="#b8c9a7"/>
+<path d="M0 315 Q170 210 340 300 T650 285 T900 270 V470 H0Z" fill="url(#hill)"/>
+<path d="M0 385 Q180 310 350 375 T690 355 T900 345 V470 H0Z" fill="#789777"/>
+<path d="M55 355 C130 295 160 190 260 190 S385 310 465 280 S590 150 665 175 S760 300 840 245" fill="none" stroke="#f8edcf" stroke-width="18" stroke-linecap="round" stroke-dasharray="2 2"/>
+<path d="M55 355 C130 295 160 190 260 190 S385 310 465 280 S590 150 665 175 S760 300 840 245" fill="none" stroke="#bd9460" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 8"/>
+<!-- justice courthouse -->
+<g transform="translate(55 282)"><path d="M-35 0 L0 -27 L35 0Z" fill="#d87c62"/><rect x="-29" y="2" width="58" height="34" rx="2" fill="#f8e5d8"/><path d="M-19 4V32 M-6 4V32 M7 4V32 M20 4V32" stroke="#b56b55" stroke-width="5"/><rect x="-36" y="34" width="72" height="6" rx="2" fill="#b56b55"/></g>
+<!-- ring glint -->
+<g transform="translate(260 145)"><circle r="22" fill="#f2d17c" stroke="#ad8845" stroke-width="5"/><circle r="11" fill="#dce9e5"/><path d="M-32 -30L-25 -22 M28 -30L22 -22 M0 -42V-32" stroke="#fff8dd" stroke-width="4" stroke-linecap="round"/></g>
+<!-- city -->
+<g transform="translate(465 240)" fill="#e6d8b7" stroke="#637d70" stroke-width="3"><path d="M-45 32V-20H-22V-4H0V-32H24V-10H45V32Z"/><path d="M-53 32H53" fill="none"/><path d="M-14 -32L0 -48L14 -32Z" fill="#d77c62"/></g>
+<!-- academy -->
+<g transform="translate(665 135)" stroke="#617b75" stroke-width="3" fill="#f7eddb"><path d="M-48 -4L0 -35L48 -4Z"/><path d="M-39 0V39 M-13 0V39 M13 0V39 M39 0V39 M-48 42H48" fill="none"/></g>
+<!-- cave -->
+<g transform="translate(760 290)"><path d="M-48 35Q-44 -30 0 -38Q44 -30 48 35Z" fill="#465b5b"/><path d="M-28 35Q-25 -5 0 -12Q25 -5 28 35Z" fill="#263c42"/><path d="M-14 12L0 -2L13 12" fill="none" stroke="#e8bd59" stroke-width="4"/></g>
+<!-- palace -->
+<g transform="translate(840 210)" fill="#f4e3c5" stroke="#8a7352" stroke-width="2.5"><path d="M-40 0L0 -24L40 0Z"/><rect x="-34" y="2" width="68" height="29"/><path d="M-22 3V29 M-7 3V29 M8 3V29 M23 3V29" stroke-width="4"/></g>
+<!-- clickable numbered stops -->
+<g font-family="Arial,sans-serif" font-weight="700" text-anchor="middle">
+<a href="#territory-1"><circle cx="55" cy="355" r="16" fill="#e87961" stroke="#fff" stroke-width="4"/><text x="55" y="361" fill="#fff" font-size="16">1</text></a>
+<a href="#territory-2"><circle cx="260" cy="190" r="16" fill="#e8bd59" stroke="#fff" stroke-width="4"/><text x="260" y="196" fill="#26343b" font-size="16">2</text></a>
+<a href="#territory-3"><circle cx="465" cy="280" r="16" fill="#6e9eae" stroke="#fff" stroke-width="4"/><text x="465" y="286" fill="#fff" font-size="16">3</text></a>
+<a href="#territory-4"><circle cx="665" cy="175" r="16" fill="#829b78" stroke="#fff" stroke-width="4"/><text x="665" y="181" fill="#fff" font-size="16">4</text></a>
+<a href="#territory-5"><circle cx="760" cy="290" r="16" fill="#536b6b" stroke="#fff" stroke-width="4"/><text x="760" y="296" fill="#fff" font-size="16">5</text></a>
+<a href="#territory-6"><circle cx="840" cy="245" r="16" fill="#d59b58" stroke="#fff" stroke-width="4"/><text x="840" y="251" fill="#fff" font-size="16">6</text></a>
+</g>
+<text x="28" y="440" font-size="12" fill="#f8f4e8" font-family="Arial,sans-serif" letter-spacing="2">THE ROAD OF QUESTIONS</text>
+</svg>
+<div class="map-caption"><strong>Six stops, one connected argument.</strong><span>Tap a numbered marker to jump to its territory.</span></div>
+</div>
+<div class="territories">
+<a class="territory" href="#territory-1"><span class="num">01 · BOOK I</span><div class="emoji">⚖️</div><h3>Justice District</h3><p>What is justice, anyway?</p><span class="ref">327a–354c ↗</span></a>
+<a class="territory" href="#territory-2"><span class="num">02 · BOOK II</span><div class="emoji">💍</div><h3>The Invisible World</h3><p>Would you still be just if nobody knew?</p><span class="ref">357a–367e ↗</span></a>
+<a class="territory" href="#territory-3"><span class="num">03 · BOOK IV</span><div class="emoji">🏙️</div><h3>City of Ideas</h3><p>Can a city be just like a person?</p><span class="ref">427c–445e ↗</span></a>
+<a class="territory" href="#territory-4"><span class="num">04 · BOOK V</span><div class="emoji">🎓</div><h3>Rulers' Academy</h3><p>Who should govern — and why?</p><span class="ref">473c–480a ↗</span></a>
+<a class="territory" href="#territory-5"><span class="num">05 · BOOK VII</span><div class="emoji">🕯️</div><h3>Cave of Shadows</h3><p>What if the world you see isn't the whole truth?</p><span class="ref">514a–521b ↗</span></a>
+<a class="territory" href="#territory-6"><span class="num">06 · BOOK VIII</span><div class="emoji">🏛️</div><h3>Kingdoms of Power</h3><p>How do political systems change and decay?</p><span class="ref">543a–569c ↗</span></a>
+</div>
+</section>
+<section class="section">
+<div class="eyebrow">The rhythm of the expedition</div><h2>Three quests in every territory</h2>
+<p class="sub">The routine stays familiar, so the thinking can go deeper. Do these together; you are co-explorers, not examiner and candidate.</p>
+<div class="quest-intro">
+<div class="quest-key"><span class="step">Quest 1</span><b>Before reading · Open the question</b><p>Begin with a dilemma or thought experiment. Make an initial guess and explain the reason behind it.</p></div>
+<div class="quest-key"><span class="step">Quest 2</span><b>Reading · Follow the argument</b><p>Read a focused passage. Notice who is speaking, what they claim, and how Socrates tests the claim.</p></div>
+<div class="quest-key"><span class="step">Quest 3</span><b>After reading · Test the thinking</b><p>Return to the first question. Try a counterexample, consider an opposing view and decide what — if anything — changed.</p></div>
+</div>
+</section>
 
-      <section class="section" aria-labelledby="map-title">
-        <div class="eyebrow">Your journey map</div>
-        <h2 id="map-title">Six territories. One big investigation.</h2>
-        <p class="sub">Each territory explores a different part of Plato's argument. Take your time: the aim is not to race through the book, but to think carefully about the ideas.</p>
-        <div class="map">
-          <article class="territory current"><div class="number">TERRITORY 01</div><div class="emoji">⚖️</div><h3>Justice District</h3><p>What is justice, anyway?</p><span class="book">Book I · 327a–354c</span><div class="current-label">Starting territory</div></article>
-          <article class="territory"><div class="number">TERRITORY 02</div><div class="emoji">💍</div><h3>The Invisible World</h3><p>Would you still be just if nobody could see?</p><span class="book">Book II · 357a–367e</span></article>
-          <article class="territory"><div class="number">TERRITORY 03</div><div class="emoji">🏙️</div><h3>City of Ideas</h3><p>Can a city be just — like a person?</p><span class="book">Book IV · 427c–445e</span></article>
-          <article class="territory"><div class="number">TERRITORY 04</div><div class="emoji">🎓</div><h3>Rulers' Academy</h3><p>Who should govern, and why?</p><span class="book">Book V · 473c–480a</span></article>
-          <article class="territory"><div class="number">TERRITORY 05</div><div class="emoji">🕯️</div><h3>Cave of Shadows</h3><p>What if what you see isn't the whole truth?</p><span class="book">Book VII · 514a–521b</span></article>
-          <article class="territory"><div class="number">TERRITORY 06</div><div class="emoji">🏛️</div><h3>Kingdoms of Power</h3><p>How do political systems change and decay?</p><span class="book">Book VIII · 543a–569c</span></article>
-        </div>
-      </section>
+<section class="territory-section" id="territory-1">
+<div class="territory-head"><div class="big">⚖️</div><div><div class="eyebrow">Territory 01 · Book I</div><h2>Justice District</h2><div class="meta">Stephanus 327a–354c · First reading focus: 327a–331d</div></div></div>
+<p class="intro">Socrates visits the Piraeus, the port of Athens, and is drawn into a conversation about justice. The first answers sound sensible — until Socrates starts testing them.</p>
+<div class="quest-box">
+<article class="quest"><span class="step">Quest 1 · Before</span><h3>The borrowed cricket bat</h3><p class="prompt">A friend lends you a cricket bat. You promise to return it tomorrow. Then you discover your friend plans to use it to hurt someone. Should you return it just because you promised?</p><p>Ask: does keeping a promise always do the right thing? Would your answer change if the intended victim had behaved terribly?</p></article>
+<article class="quest"><span class="step">Quest 2 · Read</span><h3>Meet the first definitions</h3><p>Read 327a–331d. Meet Cephalus and Polemarchus. Notice what each thinks justice requires, and listen for the question Socrates uses to test the first answer.</p><p><strong>Look for:</strong> the difference between telling the truth, repaying what is owed, and doing what is actually helpful.</p></article>
+<article class="quest"><span class="step">Quest 3 · After</span><h3>Does the promise settle it?</h3><p>Return to the cricket-bat dilemma. What did the exchange make you notice? Is justice about following a rule, considering the consequences, or something else?</p><p>Try to invent a case that makes your own answer difficult.</p></article>
+</div>
+<details><summary>Conversation companions: who have we met?</summary><p><strong>Cephalus</strong> is an older, wealthy householder. <strong>Polemarchus</strong> is his son. <strong>Socrates</strong> asks questions rather than simply announcing a definition. At this stage, pay attention to the ideas, not to memorising character biographies.</p></details>
+</section>
 
-      <section class="section" aria-labelledby="quest-title">
-        <div class="eyebrow">How each territory works</div>
-        <h2 id="quest-title">Three quests, repeated each time</h2>
-        <p class="sub">The rhythm stays familiar, while the question changes. You can explore together, disagree, and return to an idea after reading.</p>
-        <div class="quest-grid">
-          <article class="quest"><div class="step">Quest 1 · Before reading</div><h3>Open the question</h3><p>Start with a puzzle, dilemma or thought experiment. Make an initial guess and explain why — before Plato gets a say.</p></article>
-          <article class="quest"><div class="step">Quest 2 · Read and notice</div><h3>Enter the text</h3><p>Read a carefully chosen passage. Notice what Socrates and the others claim, how they support it, and where the argument turns.</p></article>
-          <article class="quest"><div class="step">Quest 3 · After reading</div><h3>Test the thinking</h3><p>Return to the opening puzzle. Does the reading change your view? Challenge the argument, try a counterexample, and leave a question open.</p></article>
-        </div>
-      </section>
+<section class="territory-section" id="territory-2">
+<div class="territory-head"><div class="big">💍</div><div><div class="eyebrow">Territory 02 · Book II</div><h2>The Invisible World</h2><div class="meta">Stephanus 357a–367e · The Ring of Gyges: 359c–360d</div></div></div>
+<p class="intro">Glaucon and Adeimantus challenge Socrates to explain why being just is worth it — not merely why it earns a good reputation. The famous ring makes its wearer invisible.</p>
+<div class="quest-box">
+<article class="quest"><span class="step">Quest 1 · Before</span><h3>The invisible choice</h3><p class="prompt">Imagine you could become invisible for one day. Nobody could catch you, identify you or prove what you had done. What would you do differently?</p><p>Would the fact that nobody could find out change what is right? What might stop you doing something unfair?</p></article>
+<article class="quest"><span class="step">Quest 2 · Read</span><h3>The Ring of Gyges</h3><p>Read 357a–367e, giving special attention to 359c–360d. Listen carefully to Glaucon's challenge: is justice something people choose for itself, or something they put up with because they fear the consequences?</p><p><strong>Look for:</strong> the difference between being just and appearing just.</p></article>
+<article class="quest"><span class="step">Quest 3 · After</span><h3>What would the ring reveal?</h3><p>Does the story prove that everyone would behave badly if they could get away with it? What other explanations might there be for someone choosing not to cheat?</p><p>Try to give the strongest answer you can on both sides.</p></article>
+</div>
+<details><summary>Conversation companion: a useful distinction</summary><p>Glaucon is presenting a challenge for Socrates to answer. Do not assume that every claim in Glaucon's speech is Plato's own final view. Ask: what would count as a convincing answer to this challenge?</p></details>
+</section>
 
-      <section class="section" aria-labelledby="start-title">
-        <div class="eyebrow">First stop</div>
-        <h2 id="start-title">Territory 01: Justice District</h2>
-        <p class="sub">Book I begins with Socrates visiting the Piraeus, the port of Athens. A conversation soon turns into a contest over what justice means.</p>
-        <div class="first">
-          <div class="eyebrow">Quest 1 · Before reading</div>
-          <h3>The borrowed cricket bat</h3>
-          <p>A friend lends you a cricket bat. You promise to return it tomorrow. But before you give it back, you discover that your friend is furious and plans to use it to hurt someone.</p>
-          <p class="prompt">Should you return the bat just because you promised? Or would returning it be the wrong thing to do?</p>
-          <p>There isn't a hidden correct answer. Try to explain what makes your choice fair or unfair. Would your answer change if the person your friend wanted to hurt had done something terrible?</p>
-          <div class="columns">
-            <div class="mini"><h4>Quest 2 · Reading</h4><p>Read <strong>Book I, 327a–331d</strong>. Meet Cephalus and Polemarchus, and notice the different ideas about justice that begin to emerge. This is a focused opening assignment, not the whole book.</p><p class="refs">Stephanus references are used because printed page numbers vary by edition. Add your edition's page numbers as you reach the passage.</p></div>
-            <div class="mini"><h4>Quest 3 · After reading</h4><p>Come back to the cricket-bat problem. Did anything in the conversation make you rethink your answer? What does the exchange suggest about whether keeping a promise is always just?</p></div>
-          </div>
-        </div>
-      </section>
-    </main>
-    <footer>ThinkTank · A place for curious minds. Understand the argument. Test the argument. Think for yourself.</footer>
-  </div>
+<section class="territory-section" id="territory-3">
+<div class="territory-head"><div class="big">🏙️</div><div><div class="eyebrow">Territory 03 · Book IV</div><h2>City of Ideas</h2><div class="meta">Stephanus 427c–445e</div></div></div>
+<p class="intro">Socrates and his companions have been constructing an imagined city. Now they look for justice in the city and then compare it with justice in an individual person.</p>
+<div class="quest-box">
+<article class="quest"><span class="step">Quest 1 · Before</span><h3>Design a fair team</h3><p class="prompt">Imagine a team where everyone wants to be captain, choose the tactics and take the best position. What would make the team work fairly?</p><p>Would fairness mean everyone gets the same role, everyone gets a say, or that each person does the job they are best suited to?</p></article>
+<article class="quest"><span class="step">Quest 2 · Read</span><h3>Find justice in the city</h3><p>Read 427c–445e. Notice how the discussion identifies the city's virtues and then describes different parts of the soul.</p><p><strong>Look for:</strong> Plato's idea that justice involves parts doing their proper work and being organised in the right relationship.</p></article>
+<article class="quest"><span class="step">Quest 3 · After</span><h3>Is harmony enough?</h3><p>Does Plato's picture of a well-ordered person make sense? Can you think of a situation where questioning your assigned role would be the just thing to do?</p><p>What might be missing if we define justice only as everyone doing their own job?</p></article>
+</div>
+<details><summary>Conversation companion: test the analogy</summary><p>Plato uses the city as a larger picture to help investigate the individual. An analogy can be illuminating without being perfect. Ask where the comparison between a city and a person works — and where it breaks down.</p></details>
+</section>
+
+<section class="territory-section" id="territory-4">
+<div class="territory-head"><div class="big">🎓</div><div><div class="eyebrow">Territory 04 · Book V</div><h2>Rulers' Academy</h2><div class="meta">Stephanus 473c–480a</div></div></div>
+<p class="intro">Plato makes a startling proposal: political trouble will not end, he says, until philosophers become rulers or rulers genuinely become philosophers. What does he mean by a philosopher — and why should that person govern?</p>
+<div class="quest-box">
+<article class="quest"><span class="step">Quest 1 · Before</span><h3>Who gets the steering wheel?</h3><p class="prompt">A ship is travelling through a storm. Who should steer: the most popular passenger, the strongest passenger, the richest passenger, or the person who understands navigation?</p><p>Is governing more like winning a popularity contest, or more like having a difficult skill? Could the skilled person still be a bad choice?</p></article>
+<article class="quest"><span class="step">Quest 2 · Read</span><h3>The philosopher-ruler</h3><p>Read 473c–480a. Follow the argument connecting philosophy, knowledge and political leadership. Notice how Socrates distinguishes knowledge from opinion.</p><p><strong>Look for:</strong> what the ruler must know, and why Plato thinks ordinary political competition may fail to select for it.</p></article>
+<article class="quest"><span class="step">Quest 3 · After</span><h3>Expertise or accountability?</h3><p>Would a person who knows more automatically govern better? Who decides whether the ruler really has knowledge? Who can challenge or remove a ruler who claims to know best?</p><p>Try to build the strongest objection to Plato's proposal.</p></article>
+</div>
+<details><summary>Conversation companion: avoid an easy shortcut</summary><p>Do not reduce the claim to “smart people should be in charge”. Plato's idea of a philosopher involves a particular account of knowledge and the good. The hard question is whether that account gives us a reliable way to identify good rulers — and keep them answerable.</p></details>
+</section>
+
+<section class="territory-section" id="territory-5">
+<div class="territory-head"><div class="big">🕯️</div><div><div class="eyebrow">Territory 05 · Book VII</div><h2>Cave of Shadows</h2><div class="meta">Stephanus 514a–521b</div></div></div>
+<p class="intro">People are chained inside a cave and take shadows for reality. One person is freed and discovers a world outside. The story asks what learning is, why truth can be uncomfortable, and what responsibility comes with seeing differently.</p>
+<div class="quest-box">
+<article class="quest"><span class="step">Quest 1 · Before</span><h3>The convincing screen</h3><p class="prompt">Suppose everyone you know has watched the same edited video and believes it shows exactly what happened. You discover the full recording tells a different story. How would you persuade them?</p><p>Would more information be enough? What if they became angry with you?</p></article>
+<article class="quest"><span class="step">Quest 2 · Read</span><h3>Enter the cave</h3><p>Read 514a–521b. Follow the prisoners, the shadows, the release and the journey towards the light. Notice that seeing more clearly is not described as comfortable or instant.</p><p><strong>Look for:</strong> what the cave represents, and why the freed person struggles when returning.</p></article>
+<article class="quest"><span class="step">Quest 3 · After</span><h3>Can truth be forced?</h3><p>Is the person who has seen outside automatically right about everything? Why might the others resist? Does the story explain education, power, or both?</p><p>Can you think of a real example where a group mistook a partial picture for the whole truth?</p></article>
+</div>
+<details><summary>Conversation companion: keep the metaphor open</summary><p>The cave is an image, not a simple code where every object has one obvious modern equivalent. Let the interpretation emerge from the details. Ask what the story helps us see, and what it might hide.</p></details>
+</section>
+
+<section class="territory-section" id="territory-6">
+<div class="territory-head"><div class="big">🏛️</div><div><div class="eyebrow">Territory 06 · Book VIII</div><h2>Kingdoms of Power</h2><div class="meta">Stephanus 543a–569c</div></div></div>
+<p class="intro">Plato describes different kinds of political systems and a sequence in which one form of government can decline into another. His account of democracy is provocative — and deserves careful scrutiny rather than instant agreement.</p>
+<div class="quest-box">
+<article class="quest"><span class="step">Quest 1 · Before</span><h3>When freedom gets complicated</h3><p class="prompt">Imagine a group where everyone is free to do whatever they like. One person wants quiet, another wants loud music, and another says nobody can tell anyone else what to do. What happens next?</p><p>How can a group protect freedom while making decisions together? When, if ever, should there be limits?</p></article>
+<article class="quest"><span class="step">Quest 2 · Read</span><h3>Plato's political sequence</h3><p>Read 543a–569c. Track the political forms Plato describes and the character traits he associates with them. Pay special attention to his account of democracy and the transition to tyranny.</p><p><strong>Look for:</strong> the steps in his argument. Which are observations, and which are predictions or value judgements?</p></article>
+<article class="quest"><span class="step">Quest 3 · After</span><h3>Does the diagnosis hold up?</h3><p>What does Plato understand about the dangers of political power? Where does he misunderstand democracy or underestimate its strengths?</p><p>Compare his claims with a real democracy, but be precise: ancient Athens and modern representative democracies are not the same system.</p></article>
+</div>
+<details><summary>Conversation companion: read critically, not dismissively</summary><p>Plato wrote in the aftermath of conflict and political upheaval in Athens, and Socrates was executed by the restored democracy in 399 BCE. That context matters, but it does not by itself prove that Plato's argument is either correct or merely personal bitterness. Separate the historical context, the argument he gives, and our evaluation of it.</p></details>
+</section>
+
+<section class="section">
+<div class="eyebrow">A note for fellow explorers</div><h2>How to use this route</h2>
+<p class="sub">These are selected passages, not a complete reading of every book. Stephanus numbers are the stable scholarly references; printed page numbers depend on the edition and translation. Add the page numbers from your own copy as you reach each passage. If a passage feels dense, pause and work out who is speaking and what claim is being tested before moving on.</p>
+<div class="reading-note"><strong>One useful habit:</strong> before deciding whether Plato is right, try to state his argument in a way he would recognise. Then challenge it. Understanding first; evaluation second.</div>
+</section>
+</main>
+<footer>ThinkTank · A place for curious minds. Big questions. Brave thinking. <br>Public expedition materials. Personal reflections and learner progress belong in a private learning space, not here.</footer>
+</div>
 </body>
 </html>
