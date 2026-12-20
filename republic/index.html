@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e8">
+  <meta name="description" content="The Republic Expedition: six territories, big questions, and a journey through Plato's Republic.">
+  <title>The Republic Expedition | ThinkTank</title>
+  <style>
+    :root{--paper:#f5f1e8;--ink:#202b35;--muted:#657078;--coral:#e87961;--gold:#e8bd59;--blue:#6e9eae;--green:#829b78;--card:#fffdf8;--line:rgba(32,43,53,.13)}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:ui-rounded,"Avenir Next",Avenir,"Segoe UI",sans-serif;line-height:1.5}
+    a{color:inherit}
+    .wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+    header{padding:22px 0;display:flex;justify-content:space-between;align-items:center;gap:18px}
+    .brand{font-weight:850;letter-spacing:-.04em;font-size:1.2rem;text-decoration:none}
+    .back{font-size:.9rem;color:var(--muted);text-decoration:none}
+    .back:hover{color:var(--coral)}
+    .hero{padding:54px 0 42px;max-width:790px}
+    .eyebrow{font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;font-weight:850;color:var(--muted)}
+    h1{font-size:clamp(2.8rem,7vw,5.3rem);line-height:.98;letter-spacing:-.075em;margin:13px 0 18px}
+    h1 span{color:var(--coral)}
+    .lead{font-size:1.16rem;color:var(--muted);max-width:680px}
+    .note{margin:28px 0 0;padding:17px 20px;border-left:4px solid var(--gold);background:rgba(255,253,248,.7);border-radius:0 13px 13px 0;color:#47535a}
+    .section{padding:35px 0;border-top:1px solid var(--line)}
+    h2{font-size:1.8rem;letter-spacing:-.05em;margin:5px 0 8px}
+    .sub{color:var(--muted);max-width:650px;margin:0 0 22px}
+    .map{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .territory{background:var(--card);border:1px solid var(--line);border-radius:19px;padding:19px;min-height:190px;position:relative;overflow:hidden}
+    .territory.current{border:2px solid var(--coral);padding:18px;background:#fffaf5}
+    .territory .number{font-size:.72rem;letter-spacing:.13em;font-weight:850;color:var(--muted)}
+    .territory .emoji{font-size:1.7rem;margin:12px 0 5px}
+    .territory h3{font-size:1.18rem;letter-spacing:-.03em;margin:0 0 5px}
+    .territory p{font-size:.9rem;color:var(--muted);margin:0}
+    .territory .book{display:inline-block;margin-top:12px;font-size:.75rem;font-weight:800;color:#68747a}
+    .current-label{display:inline-block;margin-top:10px;color:#a44e3d;font-size:.7rem;font-weight:850;letter-spacing:.1em;text-transform:uppercase}
+    .quest-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+    .quest{padding:19px;border-radius:17px;background:var(--card);border:1px solid var(--line)}
+    .quest .step{font-size:.7rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase;color:var(--coral)}
+    .quest h3{margin:8px 0 6px;font-size:1.12rem}
+    .quest p{margin:0;color:var(--muted);font-size:.91rem}
+    .first{background:#fffaf5;border:1px solid rgba(232,121,97,.28);border-radius:22px;padding:25px;margin-top:22px}
+    .first h3{font-size:1.45rem;letter-spacing:-.04em;margin:5px 0 8px}
+    .first p{color:var(--muted)}
+    .prompt{font-size:1.15rem!important;color:var(--ink)!important;font-weight:750;line-height:1.45;padding:15px 17px;background:#fffdf8;border-radius:13px;margin:18px 0!important}
+    .columns{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:16px}
+    .mini{padding:17px;background:rgba(255,255,255,.65);border-radius:14px}
+    .mini h4{margin:0 0 7px;font-size:.95rem}
+    .mini p{margin:0;font-size:.9rem}
+    .refs{font-size:.85rem;color:var(--muted)}
+    footer{padding:22px 0 35px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+    @media(max-width:720px){.map{grid-template-columns:repeat(2,minmax(0,1fr))}.quest-grid{grid-template-columns:1fr}.columns{grid-template-columns:1fr}}
+    @media(max-width:470px){.map{grid-template-columns:1fr 1fr}.territory{padding:14px;min-height:180px}.territory.current{padding:13px}.hero{padding-top:38px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header><a class="brand" href="../">← ThinkTank</a><a class="back" href="../">All expeditions</a></header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">ThinkTank · Philosophy / Politics / Justice</div>
+        <h1>The Republic<br><span>Expedition</span></h1>
+        <p class="lead">A journey into one of the biggest questions people have ever argued about: what would it take to build a just society — and who should be trusted to lead it?</p>
+        <div class="note">You don't need to agree with Plato. Your job is to understand the argument, test it, look for its weak spots, and decide what you think.</div>
+      </section>
+
+      <section class="section" aria-labelledby="map-title">
+        <div class="eyebrow">Your journey map</div>
+        <h2 id="map-title">Six territories. One big investigation.</h2>
+        <p class="sub">Each territory explores a different part of Plato's argument. Take your time: the aim is not to race through the book, but to think carefully about the ideas.</p>
+        <div class="map">
+          <article class="territory current"><div class="number">TERRITORY 01</div><div class="emoji">⚖️</div><h3>Justice District</h3><p>What is justice, anyway?</p><span class="book">Book I · 327a–354c</span><div class="current-label">Starting territory</div></article>
+          <article class="territory"><div class="number">TERRITORY 02</div><div class="emoji">💍</div><h3>The Invisible World</h3><p>Would you still be just if nobody could see?</p><span class="book">Book II · 357a–367e</span></article>
+          <article class="territory"><div class="number">TERRITORY 03</div><div class="emoji">🏙️</div><h3>City of Ideas</h3><p>Can a city be just — like a person?</p><span class="book">Book IV · 427c–445e</span></article>
+          <article class="territory"><div class="number">TERRITORY 04</div><div class="emoji">🎓</div><h3>Rulers' Academy</h3><p>Who should govern, and why?</p><span class="book">Book V · 473c–480a</span></article>
+          <article class="territory"><div class="number">TERRITORY 05</div><div class="emoji">🕯️</div><h3>Cave of Shadows</h3><p>What if what you see isn't the whole truth?</p><span class="book">Book VII · 514a–521b</span></article>
+          <article class="territory"><div class="number">TERRITORY 06</div><div class="emoji">🏛️</div><h3>Kingdoms of Power</h3><p>How do political systems change and decay?</p><span class="book">Book VIII · 543a–569c</span></article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="quest-title">
+        <div class="eyebrow">How each territory works</div>
+        <h2 id="quest-title">Three quests, repeated each time</h2>
+        <p class="sub">The rhythm stays familiar, while the question changes. You can explore together, disagree, and return to an idea after reading.</p>
+        <div class="quest-grid">
+          <article class="quest"><div class="step">Quest 1 · Before reading</div><h3>Open the question</h3><p>Start with a puzzle, dilemma or thought experiment. Make an initial guess and explain why — before Plato gets a say.</p></article>
+          <article class="quest"><div class="step">Quest 2 · Read and notice</div><h3>Enter the text</h3><p>Read a carefully chosen passage. Notice what Socrates and the others claim, how they support it, and where the argument turns.</p></article>
+          <article class="quest"><div class="step">Quest 3 · After reading</div><h3>Test the thinking</h3><p>Return to the opening puzzle. Does the reading change your view? Challenge the argument, try a counterexample, and leave a question open.</p></article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="start-title">
+        <div class="eyebrow">First stop</div>
+        <h2 id="start-title">Territory 01: Justice District</h2>
+        <p class="sub">Book I begins with Socrates visiting the Piraeus, the port of Athens. A conversation soon turns into a contest over what justice means.</p>
+        <div class="first">
+          <div class="eyebrow">Quest 1 · Before reading</div>
+          <h3>The borrowed cricket bat</h3>
+          <p>A friend lends you a cricket bat. You promise to return it tomorrow. But before you give it back, you discover that your friend is furious and plans to use it to hurt someone.</p>
+          <p class="prompt">Should you return the bat just because you promised? Or would returning it be the wrong thing to do?</p>
+          <p>There isn't a hidden correct answer. Try to explain what makes your choice fair or unfair. Would your answer change if the person your friend wanted to hurt had done something terrible?</p>
+          <div class="columns">
+            <div class="mini"><h4>Quest 2 · Reading</h4><p>Read <strong>Book I, 327a–331d</strong>. Meet Cephalus and Polemarchus, and notice the different ideas about justice that begin to emerge. This is a focused opening assignment, not the whole book.</p><p class="refs">Stephanus references are used because printed page numbers vary by edition. Add your edition's page numbers as you reach the passage.</p></div>
+            <div class="mini"><h4>Quest 3 · After reading</h4><p>Come back to the cricket-bat problem. Did anything in the conversation make you rethink your answer? What does the exchange suggest about whether keeping a promise is always just?</p></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>ThinkTank · A place for curious minds. Understand the argument. Test the argument. Think for yourself.</footer>
+  </div>
+</body>
+</html>
