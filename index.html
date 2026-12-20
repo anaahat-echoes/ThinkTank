@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e8">
+  <meta name="description" content="ThinkTank — a place for curious minds. Big questions, brave thinking, and expeditions into ideas.">
+  <title>ThinkTank — A place for curious minds</title>
+  <style>
+    :root { --paper:#f5f1e8; --ink:#202b35; --muted:#657078; --coral:#e87961; --card:#fffdf8; --line:rgba(32,43,53,.12); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:ui-rounded,"Avenir Next",Avenir,"Segoe UI",sans-serif; line-height:1.5; }
+    .wrap { width:min(1080px,calc(100% - 40px)); margin:0 auto; }
+    header { padding:25px 0; display:flex; justify-content:space-between; align-items:center; }
+    .brand { display:flex; align-items:center; gap:11px; font-weight:850; letter-spacing:-.04em; font-size:1.35rem; }
+    .mark { width:35px; height:35px; border-radius:12px 12px 12px 4px; background:var(--coral); display:grid; place-items:center; color:white; font-size:1.15rem; transform:rotate(-5deg); }
+    .eyebrow { text-transform:uppercase; letter-spacing:.16em; font-size:.72rem; font-weight:800; color:var(--muted); }
+    .hero { padding:68px 0 58px; max-width:760px; }
+    h1 { font-size:clamp(3rem,8vw,6rem); line-height:.98; letter-spacing:-.075em; margin:14px 0 22px; }
+    h1 span { color:var(--coral); }
+    .intro { max-width:610px; color:var(--muted); font-size:clamp(1.08rem,2vw,1.28rem); }
+    .rule { height:1px; background:var(--line); }
+    .section-head { display:flex; justify-content:space-between; align-items:end; gap:20px; margin:38px 0 20px; }
+    h2 { font-size:1.7rem; letter-spacing:-.045em; margin:5px 0 0; }
+    .section-note { color:var(--muted); font-size:.92rem; max-width:340px; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; padding-bottom:70px; }
+    .card { min-height:280px; padding:27px; border-radius:22px; background:var(--card); border:1px solid var(--line); display:flex; flex-direction:column; }
+    .card-top { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    .symbol { width:48px; height:48px; display:grid; place-items:center; border-radius:16px; font-size:1.55rem; }
+    .tag { color:var(--muted); font-size:.72rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+    .card h3 { font-size:1.75rem; letter-spacing:-.05em; margin:24px 0 7px; }
+    .card p { color:var(--muted); max-width:440px; margin:0 0 25px; }
+    .card a { margin-top:auto; color:var(--ink); text-decoration:none; font-weight:800; width:fit-content; border-bottom:2px solid currentColor; padding-bottom:3px; }
+    .card a:hover { color:var(--coral); }
+    .republic .symbol { background:#f8e4dc; } .science .symbol { background:#e0edf0; }
+    .coming { opacity:.78; background:#f9f7f0; } .coming .symbol { background:#e9eddf; } .coming .tag { color:#71836a; }
+    footer { border-top:1px solid var(--line); padding:22px 0 35px; color:var(--muted); font-size:.85rem; display:flex; justify-content:space-between; gap:16px; }
+    @media(max-width:650px) { .hero{padding:48px 0 42px;} .grid{grid-template-columns:1fr;} .section-head{display:block;} .section-note{margin-top:9px;} footer{display:block;} }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header><div class="brand"><div class="mark" aria-hidden="true">?</div> ThinkTank</div><div class="eyebrow">A place for curious minds</div></header>
+    <main>
+      <section class="hero"><div class="eyebrow">Curiosity first. Answers later.</div><h1>Big questions.<br><span>Brave thinking.</span></h1><p class="intro">What makes something fair? How do we know what is true? Why do people disagree? Step into an expedition, follow a question, and see where your thinking takes you.</p></section>
+      <div class="rule"></div>
+      <section aria-labelledby="expeditions">
+        <div class="section-head"><div><div class="eyebrow">Choose a path</div><h2 id="expeditions">Explore an expedition</h2></div><p class="section-note">No grades. No rush. Just good questions, interesting discoveries and ideas worth arguing about.</p></div>
+        <div class="grid">
+          <article class="card republic"><div class="card-top"><div class="symbol" aria-hidden="true">🏛️</div><span class="tag">Philosophy · Politics · Justice</span></div><h3>The Republic Expedition</h3><p>Who should rule? What is justice? Is a good society the same thing as a happy one? Explore Plato's big questions and test his answers.</p><a href="republic/">Enter the expedition →</a></article>
+          <article class="card science"><div class="card-top"><div class="symbol" aria-hidden="true">🔎</div><span class="tag">Science · Evidence · Discovery</span></div><h3>Science Detective</h3><p>Follow clues, question explanations, design small investigations and discover how evidence helps us work out what is happening.</p><a href="science-detective/">Enter the expedition →</a></article>
+          <article class="card coming"><div class="card-top"><div class="symbol" aria-hidden="true">🧭</div><span class="tag">History · Sources · Perspective</span></div><h3>History Detectives</h3><p>Investigate the past. Who recorded it, what did they leave out, and how can we tell a strong historical claim from a weak one?</p><span class="tag">An expedition in the making</span></article>
+          <article class="card coming"><div class="card-top"><div class="symbol" aria-hidden="true">⚖️</div><span class="tag">Debate · Logic · Reasoning</span></div><h3>The Argument Lab</h3><p>Build an argument, find the holes in it, understand the strongest opposing view and learn when changing your mind is a strength.</p><span class="tag">An expedition in the making</span></article>
+        </div>
+      </section>
+    </main>
+    <footer><span>ThinkTank — A place for curious minds.</span><span>Stay curious. Think carefully. Keep exploring.</span></footer>
+  </div>
+</body>
+</html>
