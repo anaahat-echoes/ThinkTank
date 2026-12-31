@@ -20,6 +20,22 @@ The learner's part is the impact of soil, rocks and minerals on human beings.
 
 The aim is not to repeat the definitions or categories covered by the others. Explore how these parts of the natural world affect human life: what we depend on them for, how they shape the things we make and use, and how they can also create problems.
 
+
+## School assignment: collaboration and presentation constraints
+
+The school has assigned the group topic **Soil, Rocks and Minerals** as a collaborative Winter Enrichment task. The group is expected to research the topic and present what it has learned.
+
+The school instructions specify that:
+- The group should divide the subtopics among its members so that everyone has a fair share of the work.
+- Each member must prepare their own slides for their assigned subtopic.
+- Once individual slides are complete, the group should combine them into one presentation.
+- The combined presentation should have a logical flow and avoid unnecessary repetition.
+- The presentation must not exceed **15 minutes**.
+- Group members should stay in touch, plan their work and contribute meaningfully.
+- Presentations are scheduled for online classes in January, after the winter break.
+
+These constraints matter to the research process. The learner should develop and explain their own subtopic, while keeping in mind how it will fit into a coherent group presentation. Research should be sufficiently focused to support a clear contribution within the overall 15-minute limit. The research companion should not take over the learner's slides or coordinate the other group members' work.
+
 ## Starting point: what has already been explored
 
 Initial research has identified these areas:
